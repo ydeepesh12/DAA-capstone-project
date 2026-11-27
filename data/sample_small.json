@@ -1,0 +1,34 @@
+{
+  "description": "Small benchmark dataset suitable for hand-tracing and viva demonstration.",
+  "vehicle": {
+    "capacity": 10,
+    "depot_id": "Hub"
+  },
+  "nodes": [
+    {"id": "Hub", "x": 0.0, "y": 0.0},
+    {"id": "C1", "x": 2.0, "y": 4.0},
+    {"id": "C2", "x": 5.0, "y": 1.0},
+    {"id": "C3", "x": 7.0, "y": 5.0},
+    {"id": "C4", "x": 3.0, "y": 7.0},
+    {"id": "C5", "x": 1.0, "y": 9.0}
+  ],
+  "edges": [
+    {"u": "Hub", "v": "C1", "weight": 4.5},
+    {"u": "Hub", "v": "C2", "weight": 5.1},
+    {"u": "C1", "v": "C2", "weight": 4.2},
+    {"u": "C1", "v": "C4", "weight": 3.2},
+    {"u": "C2", "v": "C3", "weight": 4.5},
+    {"u": "C4", "v": "C3", "weight": 4.5},
+    {"u": "C4", "v": "C5", "weight": 2.8},
+    {"u": "C1", "v": "C3", "weight": 5.1},
+    {"u": "Hub", "v": "C5", "weight": 9.2}
+  ],
+  "parcels": [
+    {"parcel_id": "P01", "destination": "C1", "weight": 3, "value": 15, "deadline": 30},
+    {"parcel_id": "P02", "destination": "C2", "weight": 4, "value": 20, "deadline": 45},
+    {"parcel_id": "P03", "destination": "C3", "weight": 2, "value": 10, "deadline": 15},
+    {"parcel_id": "P04", "destination": "C4", "weight": 5, "value": 28, "deadline": 60},
+    {"parcel_id": "P05", "destination": "C5", "weight": 2, "value": 12, "deadline": 25},
+    {"parcel_id": "P06", "destination": "C1", "weight": 1, "value": 6, "deadline": 50}
+  ]
+}
